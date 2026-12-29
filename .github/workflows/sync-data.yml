@@ -1,9 +1,7 @@
 name: Sync medication data
 
 on:
-  workflow_dispatch:          # the "Run workflow" button in the Actions tab
-  schedule:
-    - cron: '17 5 * * 1'      # every Monday, 05:17 UTC
+  workflow_dispatch:          # the "Run workflow" button in      # every Monday, 05:17 UTC
 
 permissions:
   contents: write             # lets the job commit the refreshed data
